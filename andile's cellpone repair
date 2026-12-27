@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andile's Cellphone Repair - Inanda</title>
+<style>
+body{font-family:Arial;margin:0;background:#f4f4f4;color:#222}
+.header{background:#111;color:white;text-align:center;padding:40px 20px}
+.header span{color:#00c853}
+.section{background:white;margin:16px;padding:20px;border-radius:12px}
+.service{padding:12px 0;border-bottom:1px solid #eee}
+.price{color:#00a344;font-weight:bold}
+.btn{display:block;background:#25D366;color:white;text-align:center;padding:16px;margin:16px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:18px}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>Andile's <span>Cellphone Repair</span></h1>
+<p>Fast. Affordable. Trusted.</p>
+<p>Mshayazafe, Inanda</p>
+</div>
+
+<div class="section">
+<h2>iPhone Repairs</h2>
+<div class="service"><b>Screen Replacement</b><br><span class="price">R750</span></div>
+<div class="service"><b>Battery Replacement</b><br><span class="price">R600</span></div>
+<div class="service"><b>Charging Port Repair</b><br><span class="price">From R300</span></div>
+</div>
+
+<div class="section">
+<h2>Android Repairs</h2>
+<div class="service"><b>Screen, Battery & Charging Port</b><br><span class="price">From R300</span><br>Price depends on phone model</div>
+<div class="service"><b>Software & Troubleshooting</b><br>Ask on WhatsApp</div>
+</div>
+
+<div class="section">
+<h2>Why Choose Us?</h2>
+<p>✓ Same-day repairs on most phones<br>
+✓ Honest prices, no surprises<br>
+✓ We test your phone with you before you pay</p>
+</div>
+
+<a class="btn" href="https://wa.me/27728976676?text=Hi%20Andile,%20I%20need%20a%20phone%20repair">Chat on WhatsApp: 072 897 6676</a>
+
+<div class="section">
+<h2>Location & Hours</h2>
+<p>Mshayazafe, Inanda, 4310<br>Open: Mon - Sat, 8am - 6pm</p>
+</div>
+</body>
+</html>
